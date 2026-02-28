@@ -1,0 +1,35 @@
+# Virtual environment
+myenv/
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated screenshots (from demo)
+screenshot_*.png
+
+# Local / env files (if you add any later)
+.env
+.env.local
+*.local
